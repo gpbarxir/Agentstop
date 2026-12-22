@@ -1,2 +1,2 @@
 # Agentstop
-A simple payment firewall for AI agents (learning project)
+A simple firewall for AI agents (learning project)
